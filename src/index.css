@@ -1,0 +1,72 @@
+body
+{
+  background-color:yellowgreen;
+}
+.clientForm > .field::before
+{
+  position: absolute;
+  margin-top: 0.4rem;
+  margin-left: -1.5rem;
+  content: "*";
+  color:red;
+}
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+.addOrder::after
+{
+  content: "+";
+  font-size: 34px;
+}
+.form-bg
+{
+  background-color: whitesmoke;
+}
+.forgot-link
+{
+  cursor: pointer;
+}
+@media screen and (min-width:768px) and (max-width:991px) {
+  .order-form
+  {
+    min-width: 64vw;
+  }
+}
+.portal
+{
+  background-color: aquamarine;
+}
+.dashboard-card
+{
+  background-color: whitesmoke;
+}
+@media(max-width:767px)
+{
+  .dashboard
+  {
+    height: 100vh;
+  }
+}
+@media(max-width:446px)
+{
+  .image
+  {
+    width: 41vw;
+  }
+}
+.navbar-toggler
+{
+  background-color: aqua;
+}
+.logo{
+  width: 7rem !important;
+}
+.responsive-h1 {
+  /* Minimum: 1.5rem (24px), Preferred: 4vw, Maximum: 2.75rem (44px) */
+  font-size: clamp(1.5rem, 4vw, 2.75rem);
+  line-height: 1.2;
+}
