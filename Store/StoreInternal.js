@@ -5,7 +5,7 @@ import userAddReducer from "./dispatchSignUpSlice.js"
 import profileReducer from "./dispatchProfilesSlice.js"
 import loginReducer from "./dispatchLoginSlice.js"
 import orderReducer from "./dispatchOrdersSlice.js"
-import gasReducer from "../../../../Store/gasSlice.js"
+import gasReducer from "./gasSlice.js"
 import {
     FLUSH,
     REHYDRATE,

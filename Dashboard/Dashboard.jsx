@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom"
 import { useDispatch } from "react-redux"
 import { useSelector } from "react-redux"
 import {logoutDispatch} from "../Store/dispatchLoginSlice.js"
-import { persistor } from "../Store/storeInternal.js";
+import { persistor } from "../Store/StoreInternal.js";
 const Dashboard = () => {
     const navigate = useNavigate();
     const dispatch = useDispatch();
